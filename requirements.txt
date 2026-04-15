@@ -1,0 +1,6 @@
+sqlalchemy
+fastapi
+uvicorn
+dash
+plotly
+pandas
