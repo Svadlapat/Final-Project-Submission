@@ -1,1 +1,2 @@
-# Final-Project-Submission
+The primary objective of the HealthTrack system is to design and implement a functional health monitoring application using modern technologies. The project aims to store user data efficiently, analyze health parameters, and provide meaningful outputs.
+Another objective is to build a modular system that includes database management, backend processing, risk evaluation, and graphical representation. The project also focuses on simulating a real-world application environment using tools like APIs and dashboards.
